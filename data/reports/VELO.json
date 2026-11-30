@@ -64,9 +64,9 @@
   "layout_version": 3,
   "source_markdown": {
     "path": "banking-rails/VELO.md",
-    "sha256": "60c829ff15aee11bd0ff6ab7094b256b55f8a8f46b8dfa827db888ff54ece85f",
-    "bytes": 11935,
-    "extracted_at": "2026-11-17 05:38 MST",
+    "sha256": "af3489fe5b175a78d5b354542aa0b399af5185a994b46d5f2e932acc51dc63aa",
+    "bytes": 30285,
+    "extracted_at": "2026-11-30 07:29 MST",
     "timezone_label": "MST"
   },
   "retrieval": {
@@ -104,6 +104,55 @@
       "kind": "other",
       "tier": "A",
       "date_read": "16 Nov 2026"
+    },
+    {
+      "claim": "Circulating figure is Velo's own fixed number",
+      "url": "https://blockchainexplorer.velo.org/api/velo/circulating_supply",
+      "kind": "other",
+      "tier": "A",
+      "date_read": "30 Nov 2026"
+    },
+    {
+      "claim": "17.56B unlocked, ~7B locked (Jul 2025)",
+      "url": "https://veloprotocol.medium.com/velo-token-circulating-supply-update-a42e794085fd",
+      "kind": "other",
+      "tier": "A",
+      "date_read": "30 Nov 2026"
+    },
+    {
+      "claim": "Signer weights of the #1 and #2 holders",
+      "url": "https://horizon.stellar.org/accounts/GCUAZB7ELECT4IVTNXYIDL4BVTJCNBAMX7MZLV4SOQ52Y6XOFVMOHBTB",
+      "kind": "other",
+      "tier": "A",
+      "date_read": "30 Nov 2026"
+    },
+    {
+      "claim": "Signer weights of the #1 and #2 holders",
+      "url": "https://horizon.stellar.org/accounts/GDDHS46N6OV6BE5BKYHYST6SOE5656G4RKKEVTEO6W4RCSVNWW26FLBK",
+      "kind": "other",
+      "tier": "A",
+      "date_read": "30 Nov 2026"
+    },
+    {
+      "claim": "BNB Chain copy: 30B minted",
+      "url": "https://bscscan.com/token/0xf486ad071f3bee968384d2e39e2d8af0fcf6fd46#balances",
+      "kind": "other",
+      "tier": "A",
+      "date_read": "30 Nov 2026"
+    },
+    {
+      "claim": "Zebec named as card partner",
+      "url": "https://x.com/Zebec_HQ/status/2085014646251978843",
+      "kind": "other",
+      "tier": "A",
+      "date_read": "30 Nov 2026"
+    },
+    {
+      "claim": "Zebec named as card partner",
+      "url": "https://x.com/veloprotocol/status/2085030354784813486",
+      "kind": "other",
+      "tier": "A",
+      "date_read": "30 Nov 2026"
     }
   ],
   "addresses_examined": [],

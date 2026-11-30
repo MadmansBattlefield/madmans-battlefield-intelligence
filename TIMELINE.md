@@ -101,6 +101,8 @@ At about 5:30 PM MST the same day, Madman approved logging every 24 November fin
 
 On 25 November 2026, about 4:50 AM MST, Madman approved two corrections to the ZBCN treasury advisory and a new reported-only section on where the ZBCN sale proceeds went. The 40.25M ZBCN once described as sent to a "Trading Bot" were RFQ sales to a market maker for 889.29 SOL, and two hop wallets turned out to be reused. Following the cash: about 97% of the 7,141.87 SOL raised was bridged to Hyperliquid, swapped there, and returned to Solana and Ethereum, ending mainly at Binance-tagged and other exchange-scale wallets. No proceeds returned to known Zebec wallets, which the report says does not clear Zebec. No score, badge, formula, or holder-accrual change was made; the Real Rails treasury badge stays CAUTION.
 
+On 30 November 2026, Madman approved a reported-only update to the VELO report, published at about 7:30 AM MST. It works the report's two open items from free primary sources. CoinGecko's circulating figure turned out to be Velo's own fixed, self-reported number, with no public list of excluded addresses. On-chain, about 4.1B of the 6.44B "not circulating" VELO ties to one group of linked Stellar accounts, labelled a hypothesis, and about 2.3B can't be placed. The update also corrects how the two largest multisig wallets were described, finds that the BNB Chain copy has 30B minted rather than 24B, confirms the DefiLlama fee record is Velo's own small DEX, and names Zebec as the card partner from official posts. No score, badge, formula, or holder-accrual change was made; VELO stays 3.6 FAIL.
+
 ---
 
 

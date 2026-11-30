@@ -20,6 +20,23 @@ A project-growth narrative, with counts, is in [TIMELINE.md](TIMELINE.md).
 
 ---
 
+## 2026-11-30 — VELO: open items 1 and 2, BSC supply, signer-weight corrections, DefiLlama identity, card-partner note (reported only; score stays 3.6 FAIL)
+
+Approved by Madman. No v3 score, badge, formula, gate, or `revenue_reaches_holders` change. VELO stays **3.6 / 10, ❌ FAIL**, and the front-matter `last_updated` date was left as it was (2026-11-16).
+
+- **[VELO](banking-rails/VELO.md), new section "Open items 1 and 2, 30 Nov 2026 (MST)":**
+  - **Not-circulating supply (open item 2):** CoinGecko's 17.56B circulating figure is Velo's own fixed, self-reported number, unchanged since Velo's 29 Jul 2025 post. No public list of excluded addresses exists. On-chain, about 4.13B ties to one group of linked Stellar accounts (eight multisigs created two weeks before launch plus accounts they funded, including ten 50M single-key wallets made on 29–30 Dec 2025 MST). About 2.3B is unmapped. Hypothesis, Unverified.
+  - **Top 10 (open item 1):** 49.0% of supply today. Three tie to the Velo-linked group (Hypothesis), about six look like exchange wallets (Uphold and Gate by third-party directory label; others unnamed or weak leads), and the 1.41B #3 holder is unknown.
+  - **Signer-weight corrections:** the #1 holder is not a true 2-of-4 (one key can move the funds alone) and the #2 holder needs one weight-3 key plus any one other, not 4 of 6. Corrected in place with correction marks. Holdings score stays 3.
+  - **BNB Chain copy:** read directly on RPC: 30B minted (not 24B), 6.0B at the burn address, one wallet holding 9.65B (32.2%). Not reconciled with the 24B total; added as open item 3 (research gap, not a score item).
+  - **DefiLlama `velo-finance`:** confirmed as Velo Labs' own BNB Chain DEX, not Velodrome. It covers one small product only; the revenue score stays 1.
+  - **Card partner:** Zebec is now named, citing the official 5 Aug 2026 posts from both Velo and Zebec on X (Tier A). The posts announce a partnership; they do not show the card is live or used. Product score stays 5.
+  - Open items 1 and 2 stay open, with what still closes them.
+- **Sources and labels:** free public data only (Stellar Horizon, BNB Chain RPC, Velo's own endpoint, site and Medium post, CoinGecko, DefiLlama, official X posts). stellar.expert directory names are third-party leads; on-chain pattern readings are labelled Hypothesis (Unverified).
+- **JSON:** `data/reports/VELO.json` was updated in its `source_markdown` hash, byte count and extraction time, plus seven new `evidence_links` entries dated 30 Nov 2026. Scores and `last_updated` are unchanged.
+
+---
+
 ## 2026-11-25 — ZBCN: two corrections and where the sale proceeds went (reported only; badge stays CAUTION)
 
 Approved by Madman. No v3 score, badge, formula, gate, or `revenue_reaches_holders` change. The Real Rails treasury badge for ZBCN stays **CAUTION**, and the front-matter `last_updated` date was left as it was.
