@@ -19,7 +19,7 @@ section_scores:
   catalysts: 3
 gates_failed: [revenue, selling]
 red_lines:
-  one_hop_sale_status: proven
+  one_hop_sale_status: not_proven
   hack_exploit: none
   mint_role_used: not_used_still_possible
   control_dispute_at_company: active_litigation
@@ -357,4 +357,12 @@ Madman approved opening a formal review on 9 Dec 2026 (6:29 AM MST). The Real Ra
 - **Timing:** 5 of the 12 sends fell on pump days (p ≈ 0.016 at the 10% threshold; p ≈ 0.10 at 20% and 0.21 at 30%). In the 24 hours after each send, the price fell 8 times and rose 4 (median −3.2%). The sends came on irregular dates, in odd, computed-looking amounts (e.g. 23,684,217 ONDO), unlike the round 20–26M lots the Safe sent to other Safes.
 - **Disclosure:** no Ondo statement covering these 12 sends was found. A Blockworks-compiled disclosure filing (21 Sep 2026) lists no market-making agreement or token loan, and notes that the Foundation has not disclosed its multisig set-up.
 - **What it means:** the evidence now leans toward **distribution into custody accounts** (hypothesis, not a finding). Tokens fanned out to custody vaults within minutes, some still sit there untouched, and no proceeds returned. But about 150M ended up in wallets whose next step can't be seen, so a sale through Coinbase Prime is not ruled out. That is why the review is open and not closed. It would clear with an Ondo statement or document tying these sends to allocation payouts. It would become a FAIL with evidence that Ondo sold.
-- **v3 field note:** `one_hop_sale_status` stays **proven** as written. The 16 Nov amendment's condition (c) still holds (no published reason covers these sends). Whether the custody fan-out should change that call is Madman's decision; this appendix does not change it.
+- **v3 field note:** when this appendix was written, `one_hop_sale_status` was **proven**. The 16 Nov amendment's condition (c) still holds (no published reason covers these sends). Madman decided on 9 Dec 2026 (9:42 AM MST) that the page should say a sale is not proven, because the coins went to custody. See the next appendix.
+
+## Sale not proven, coins went to custody, 9 Dec 2026 (MST)
+
+Madman decided on 9 Dec 2026 (9:42 AM MST): the page should say **a sale isn't proven; the coins went to custody**.
+
+- **Plain language:** About 98.7% of the 240M ONDO that Safe `0xEA57…` sent to Coinbase (236.9M) went from Coinbase into custody wallets within minutes. A sale can't be seen or ruled out.
+- **Field change:** `one_hop_sale_status` **proven → not proven**, in the front matter and in `data/reports/ONDO.json`.
+- **Scores in this commit:** Selling **3**, overall **4.6**, the Selling hard gate, `pump_day_disclosure_quality: silence` and `pump_day_undisclosed_penalty_applied: true` are all left as they were. The 16 Nov one-hop amendment links a `not_proven` status to Selling 4 and no silence penalty. Whether to apply that (Selling 3 → 4, overall 4.6 → 4.7, gate off, still FAIL) is a separate decision for Madman, so it is not changed here.

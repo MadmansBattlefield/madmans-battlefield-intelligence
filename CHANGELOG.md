@@ -20,6 +20,15 @@ A project-growth narrative, with counts, is in [TIMELINE.md](TIMELINE.md).
 
 ---
 
+## 2026-12-09 — ONDO: `one_hop_sale_status` proven → not proven (Madman decision 9:42 AM MST; v3 scores unchanged)
+
+Approved by Madman (9:42 AM MST): "Change ONDO to say a sale isn't proven, coins went to custody."
+
+- **[ONDO](banking-rails/ONDO.md):** the front-matter field `one_hop_sale_status` changes from `proven` to `not_proven`, mirrored in `data/reports/ONDO.json` (`red_lines` and `pump_day_test`). A new appendix, "Sale not proven, coins went to custody, 9 Dec 2026 (MST)", says in plain language that about 98.7% of the 240M ONDO (236.9M) went from Coinbase into custody wallets within minutes, and that a sale can't be seen or ruled out.
+- **Scores:** Selling stays **3**, overall stays **4.6** FAIL, and the Selling hard gate, disclosure quality `silence` and `pump_day_undisclosed_penalty_applied: true` stay as they were. The 16 Nov one-hop amendment links `not_proven` to Selling 4 and no silence penalty; applying that (Selling 3 → 4, overall 4.6 → 4.7, gate off, still FAIL) is a separate decision for Madman and is not applied here.
+
+---
+
 ## 2026-12-09 — ONDO: Under Investigation review opened; Coinbase fan-out to custody traced (reported only; v3 score unchanged)
 
 Approved by Madman (6:29 AM MST). The Real Rails treasury badge for ONDO moves from CAUTION to **Under Investigation**. No v3 score, verdict, gate, red-line field, formula or `revenue_reaches_holders` change; `one_hop_sale_status` stays `proven` as written.

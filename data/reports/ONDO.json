@@ -37,7 +37,7 @@
     }
   },
   "red_lines": {
-    "one_hop_sale_status": "proven",
+    "one_hop_sale_status": "not_proven",
     "hack_exploit": "none",
     "mint_role_used": "not_used_still_possible",
     "control_dispute_at_company": "active_litigation",
@@ -73,9 +73,9 @@
   "layout_version": 3,
   "source_markdown": {
     "path": "banking-rails/ONDO.md",
-    "sha256": "70db565038182ed734af097d41c2d0587071013c5876937d520c6a388cc54fef",
-    "bytes": 49671,
-    "extracted_at": "2026-12-09 06:41 MST",
+    "sha256": "dcc8712d4b62b4a450081e8503253fe3409ba84fcea9d112e22cc5a0d43b49c1",
+    "bytes": 50663,
+    "extracted_at": "2026-12-09 09:44 MST",
     "timezone_label": "MST"
   },
   "retrieval": {
@@ -439,7 +439,7 @@
     "selling_not_proven": false,
     "disclosure_quality": "silence",
     "pump_day_undisclosed_penalty_applied": true,
-    "one_hop_sale_status": "proven",
+    "one_hop_sale_status": "not_proven",
     "flags_noted_in_report": [
       "admin_safe_funds_to_exchange: yes (100.5M ONDO via Safe 0xEA57 into 5 Coinbase deposit addresses, 27 Aug – 13 Oct 2026; 18.2M on the 21 Sep pump day; undisclosed)"
     ]
