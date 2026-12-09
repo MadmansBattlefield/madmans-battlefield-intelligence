@@ -3,13 +3,13 @@ ticker: ONDO
 name: Ondo
 chain: ethereum
 contract: "0xfAbA6f8e4a5E8Ab82F62fe7C39859FA577269BE3"
-overall_score: 4.6
+overall_score: 4.7
 overall_verdict: FAIL
 section_scores:
   revenue: 3
   foundation_team: 4
   insider_holdings: 3
-  selling_behavior: 3
+  selling_behavior: 4
   tokenomics_supply: 2
   liquidity_market: 9
   product_development: 7
@@ -17,7 +17,7 @@ section_scores:
   security_audits: 6
   regulatory: 7
   catalysts: 3
-gates_failed: [revenue, selling]
+gates_failed: [revenue]
 red_lines:
   one_hop_sale_status: not_proven
   hack_exploit: none
@@ -28,8 +28,8 @@ methodology_effective: 2026-11-16
 revenue_reaches_holders: "no"
 revenue_mechanism: "The token is a governance coupon with no cash flow from Ondo's products."
 pump_day_price_source: "Gate ONDO_USDT UTC daily closes, re-run 17 Nov 2026 with scripts/pump_day_test.py (51 of 361 days)"
-pump_day_disclosure_quality: silence
-pump_day_undisclosed_penalty_applied: true
+pump_day_disclosure_quality: not_applicable
+pump_day_undisclosed_penalty_applied: false
 dual_review: not_run
 attributions:
   - address: "0xea5785e1727de2ba2cefd102cb2dd91e018675e1"
@@ -45,7 +45,7 @@ layout_version: 3
 
 ## 🧾 QUICK REVIEW CARD
 
-### ONDO · Overall grade **4.6 / 10 · ❌ FAIL**
+### ONDO · Overall grade **4.7 / 10 · ❌ FAIL**
 
 **Summary:** Ondo the company runs billions in real tokenized products. ONDO the token earns none of it, has a live mint role, and half the supply sits in one 4-of-7 Safe with no on-chain lock. New: a Safe funded only by that admin Safe sent 100.5M ONDO into Coinbase deposit addresses in Aug–Oct 2026, one batch on a pump day, with no disclosure.
 
@@ -58,7 +58,7 @@ layout_version: 3
 | 💰 Revenue | 3/10 | ❌ FAIL |
 | 🏛️ Foundation & team | 4/10 | ❌ FAIL |
 | 🪙 Foundation / team holdings | 3/10 | ❌ FAIL |
-| 📉 Selling behavior | 3/10 | ❌ FAIL |
+| 📉 Selling behavior | 4/10 | ❌ FAIL |
 | 📊 Tokenomics & supply | 2/10 | ❌ FAIL |
 | 💧 Liquidity & market | 9/10 | ✅ PASS |
 | 🧑‍💻 Product & development | 7/10 | ✅ PASS |
@@ -72,7 +72,7 @@ layout_version: 3
 ---
 
 
-# 🪪 ONDO · Ondo · 4.6 / 10 · ❌ FAIL
+# 🪪 ONDO · Ondo · 4.7 / 10 · ❌ FAIL
 
 > **One line:** Ondo the company runs billions in real tokenized products. ONDO the token earns none of it, has a live mint role, and half the supply sits in one 4-of-7 Safe with no on-chain lock. New: a Safe funded only by that admin Safe sent 100.5M ONDO into Coinbase deposit addresses in Aug–Oct 2026, one batch on a pump day, with no disclosure.
 
@@ -128,7 +128,7 @@ layout_version: 3
 
 **What it means:** Over half the supply can be moved by four signatures today, despite the "January 2027 unlock" story.
 
-## 📉 Selling behavior — Do insiders sell into pumps? · 3/10 · ❌ FAIL
+## 📉 Selling behavior — Do insiders sell into pumps? · 4/10 · ❌ FAIL
 
 | Test | Result | Source |
 |---|---|---|
@@ -275,7 +275,7 @@ layout_version: 3
 | 4 | **Where `0x1d1daecc…` took the 8.32M on 16 Jul (pump day)** | Etherscan `tokentx` for `0x1d1daecc…` and its next hop | Free |
 | 5 | **Jan 2027 tranche size (1.71B vs 1.94B)** | Ondo Foundation governance post or a signed FIP-08 schedule | Free |
 | 6 | **Who signs the 4-of-7 admin Safe** | Safe `getOwners()` plus Ondo disclosure; Arkham signer tags | Free |
-| 7 | ~~FIP-08 timing vs the `0xEA57…` payout window~~ **Done 17 Nov 2026:** FIP-08 is a January anniversary schedule and does not cover the Apr–Oct 2026 Coinbase payouts. No other official reason was found, so `one_hop_sale_status` is **proven** and Selling is **3** after the silence penalty | — | — |
+| 7 | ~~FIP-08 timing vs the `0xEA57…` payout window~~ **Done 17 Nov 2026:** FIP-08 is a January anniversary schedule and does not cover the Apr–Oct 2026 Coinbase payouts. No other official reason was found, so `one_hop_sale_status` is **proven** and Selling is **3** after the silence penalty. **Reversed 9 Dec 2026 (9:46 AM MST, Madman):** `one_hop_sale_status` is now **not proven** and Selling is **4** (see the "Sale not proven, coins went to custody" appendix) | — | — |
 | 8 | **Admin Safe 5,179,207,574 + CoinGecko circulating 4.87B ≈ 10.05B, above the 10B cap** | Reconcile CoinGecko circulating with the Safe balance and any already-circulating unlocks | Free |
 | 9 | **Re-count the 11-of-33 `0xEA57…` pump-day sends against Gate pump days** (those counts may still use the earlier day set) | Re-run the send list against the 17 Nov 2026 Gate pump-day list | Free |
 
@@ -365,4 +365,4 @@ Madman decided on 9 Dec 2026 (9:42 AM MST): the page should say **a sale isn't p
 
 - **Plain language:** About 98.7% of the 240M ONDO that Safe `0xEA57…` sent to Coinbase (236.9M) went from Coinbase into custody wallets within minutes. A sale can't be seen or ruled out.
 - **Field change:** `one_hop_sale_status` **proven → not proven**, in the front matter and in `data/reports/ONDO.json`.
-- **Scores in this commit:** Selling **3**, overall **4.6**, the Selling hard gate, `pump_day_disclosure_quality: silence` and `pump_day_undisclosed_penalty_applied: true` are all left as they were. The 16 Nov one-hop amendment links a `not_proven` status to Selling 4 and no silence penalty. Whether to apply that (Selling 3 → 4, overall 4.6 → 4.7, gate off, still FAIL) is a separate decision for Madman, so it is not changed here.
+- **Score follows the rule (Madman, 9 Dec 2026, 9:46 AM MST):** under the 16 Nov one-hop amendment a `not_proven` sale scores Selling **4** with no silence penalty. Selling **3 → 4**, overall **4.6 → 4.7**, and the Selling hard gate is off. The overall verdict stays ❌ FAIL because the Revenue hard gate (Revenue 3) still trips. `pump_day_disclosure_quality` **silence → not_applicable** and `pump_day_undisclosed_penalty_applied` **true → false**, as for other not-proven reports. The Real Rails badge is separate and stays Under Investigation.

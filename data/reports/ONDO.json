@@ -4,13 +4,13 @@
   "name": "Ondo",
   "chain": "ethereum",
   "contract": "0xfAbA6f8e4a5E8Ab82F62fe7C39859FA577269BE3",
-  "overall_score": 4.6,
+  "overall_score": 4.7,
   "overall_verdict": "FAIL",
   "section_scores": {
     "revenue": 3,
     "foundation_team": 4,
     "insider_holdings": 3,
-    "selling_behavior": 3,
+    "selling_behavior": 4,
     "tokenomics_supply": 2,
     "liquidity_market": 9,
     "product_development": 7,
@@ -21,8 +21,7 @@
   },
   "sections_passed": 5,
   "gates_failed": [
-    "revenue",
-    "selling_behavior"
+    "revenue"
   ],
   "hard_gates": {
     "revenue": {
@@ -31,9 +30,9 @@
       "tripped": true
     },
     "selling_behavior": {
-      "score": 3,
+      "score": 4,
       "threshold": 3,
-      "tripped": true
+      "tripped": false
     }
   },
   "red_lines": {
@@ -50,8 +49,8 @@
     "revenue_reaches_holders": "no",
     "revenue_mechanism": "The token is a governance coupon with no cash flow from Ondo's products.",
     "pump_day_price_source": "Gate ONDO_USDT UTC daily closes, re-run 17 Nov 2026 with scripts/pump_day_test.py (51 of 361 days)",
-    "pump_day_disclosure_quality": "silence",
-    "pump_day_undisclosed_penalty_applied": true,
+    "pump_day_disclosure_quality": "not_applicable",
+    "pump_day_undisclosed_penalty_applied": false,
     "dual_review": "not_run",
     "attributions": [
       {
@@ -73,9 +72,9 @@
   "layout_version": 3,
   "source_markdown": {
     "path": "banking-rails/ONDO.md",
-    "sha256": "dcc8712d4b62b4a450081e8503253fe3409ba84fcea9d112e22cc5a0d43b49c1",
-    "bytes": 50663,
-    "extracted_at": "2026-12-09 09:44 MST",
+    "sha256": "5b28fad0281651aa127e4841c6d6464f8b76c2b0e7c36f5a9dfb48d3c7d91d5b",
+    "bytes": 50953,
+    "extracted_at": "2026-12-09 09:48 MST",
     "timezone_label": "MST"
   },
   "retrieval": {
@@ -435,10 +434,10 @@
     "threshold_pct": 10,
     "methodology_effective_from": "2026-11-16",
     "rescored_under_effective_rules": true,
-    "proven_pump_day_sale": "yes",
-    "selling_not_proven": false,
-    "disclosure_quality": "silence",
-    "pump_day_undisclosed_penalty_applied": true,
+    "proven_pump_day_sale": "no",
+    "selling_not_proven": true,
+    "disclosure_quality": "not_applicable",
+    "pump_day_undisclosed_penalty_applied": false,
     "one_hop_sale_status": "not_proven",
     "flags_noted_in_report": [
       "admin_safe_funds_to_exchange: yes (100.5M ONDO via Safe 0xEA57 into 5 Coinbase deposit addresses, 27 Aug – 13 Oct 2026; 18.2M on the 21 Sep pump day; undisclosed)"

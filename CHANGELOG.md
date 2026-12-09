@@ -20,12 +20,12 @@ A project-growth narrative, with counts, is in [TIMELINE.md](TIMELINE.md).
 
 ---
 
-## 2026-12-09 — ONDO: `one_hop_sale_status` proven → not proven (Madman decision 9:42 AM MST; v3 scores unchanged)
+## 2026-12-09 — ONDO: `one_hop_sale_status` proven → not proven; Selling 3 → 4, overall 4.6 → 4.7 (Madman decisions 9:42 and 9:46 AM MST)
 
 Approved by Madman (9:42 AM MST): "Change ONDO to say a sale isn't proven, coins went to custody."
 
 - **[ONDO](banking-rails/ONDO.md):** the front-matter field `one_hop_sale_status` changes from `proven` to `not_proven`, mirrored in `data/reports/ONDO.json` (`red_lines` and `pump_day_test`). A new appendix, "Sale not proven, coins went to custody, 9 Dec 2026 (MST)", says in plain language that about 98.7% of the 240M ONDO (236.9M) went from Coinbase into custody wallets within minutes, and that a sale can't be seen or ruled out.
-- **Scores:** Selling stays **3**, overall stays **4.6** FAIL, and the Selling hard gate, disclosure quality `silence` and `pump_day_undisclosed_penalty_applied: true` stay as they were. The 16 Nov one-hop amendment links `not_proven` to Selling 4 and no silence penalty; applying that (Selling 3 → 4, overall 4.6 → 4.7, gate off, still FAIL) is a separate decision for Madman and is not applied here.
+- **Score follows the rule (Madman, 9:46 AM MST):** under the 16 Nov one-hop amendment, Selling **3 → 4**, overall **4.6 → 4.7**, Selling hard gate off (still ❌ FAIL via the Revenue gate); `pump_day_disclosure_quality` silence → not_applicable and `pump_day_undisclosed_penalty_applied` true → false. The public ranking page already listed ONDO at 4.7 (#34, Revenue gate), so its position is unchanged. Real Rails unchanged (Under Investigation, 38.8, #34).
 
 ---
 
