@@ -20,6 +20,15 @@ A project-growth narrative, with counts, is in [TIMELINE.md](TIMELINE.md).
 
 ---
 
+## 2026-12-09 — ONDO: Under Investigation review opened; Coinbase fan-out to custody traced (reported only; v3 score unchanged)
+
+Approved by Madman (6:29 AM MST). The Real Rails treasury badge for ONDO moves from CAUTION to **Under Investigation**. No v3 score, verdict, gate, red-line field, formula or `revenue_reaches_holders` change; `one_hop_sale_status` stays `proven` as written.
+
+- **[ONDO](banking-rails/ONDO.md), new appendix "Under Investigation opened, 9 Dec 2026 (MST)":** each of the Safe's 12 Coinbase deposits (240.0M ONDO, 23 Apr – 13 Oct 2026) was sent on by Coinbase within minutes, in one batch transaction each, to Coinbase Prime custody wallets and Nansen-labeled "ONDO Custody Vaults" (236.9M, 98.7%; all 12 receipts read on-chain). 27.7M sits untouched, 58.8M moved only between custody wallets, and 150.2M went to custody wallets that cycle back to Coinbase, where any sale is invisible. No proceeds returned to Ondo wallets. 5 of 12 sends were on pump days (p ≈ 0.016 at 10%).
+- The evidence leans toward custody distribution (hypothesis). The review stays open until Ondo explains the sends or a sale is shown.
+
+---
+
 ## 2026-12-09 — Nansen follow-ups: CARDS, ENA, BNKR, ARB; 9 Dec LINK, ZBCN and ONDO appendices logged (reported only)
 
 No v3 score, badge, formula, gate, or `revenue_reaches_holders` change. Nansen labels are leads; every transfer and balance cited was read on-chain.
