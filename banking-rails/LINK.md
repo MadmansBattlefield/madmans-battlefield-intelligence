@@ -232,9 +232,9 @@ layout_version: 3
 | # | Open item | Exactly how to close it | Cost / access |
 |---|---|---|---|
 | 1 | **Did Chainlink disclose the 58.85M sent to Binance?** | Search Chainlink blog / X / transparency posts for the Dec 2025, Apr, Jun and Oct 2026 batches; ask Chainlink Labs what the Binance account is used for (node-operator rewards, OTC, sales) | Free |
-| 2 | **Full list of non-circulating Safes and their balances** | Enumerate Etherscan "Noncirculating Supply Safe" tags and Arkham's "Chainlink: Non-Circulating Supply" addresses; sum `balanceOf` | Free (Arkham login) |
-| 3 | **What `0xd50f…` → `0x7a28b8cf…` pays for** | Trace `0x7a28b8cf…` onward flows; ask Chainlink | Free |
-| 4 | **Reserve balance (>6M LINK claimed)** | Read the Chainlink Reserve contract `balanceOf` | Free |
+| 2 | ~~**Full list of non-circulating Safes and their balances**~~ **Closed 9 Dec 2026:** 9 Safes, 233,150,000 LINK (see the 9 Dec appendix) | Enumerate Etherscan "Noncirculating Supply Safe" tags and Arkham's "Chainlink: Non-Circulating Supply" addresses; sum `balanceOf` | Free (Arkham login) |
+| 3 | ~~**What `0xd50f…` → `0x7a28b8cf…` pays for**~~ **Mostly closed 9 Dec 2026:** staking rewards and the Payment Layer (see the 9 Dec appendix); payout purpose still Unverified | Trace `0x7a28b8cf…` onward flows; ask Chainlink | Free |
+| 4 | ~~**Reserve balance (>6M LINK claimed)**~~ **Closed 9 Dec 2026:** 7,061,892.92 LINK, never withdrawn (see the 9 Dec appendix) | Read the Chainlink Reserve contract `balanceOf` | Free |
 | 5 | **Regulatory status** | Look for licences / filings for Chainlink Labs and the Foundation | Free |
 
 ---
@@ -255,3 +255,47 @@ This appendix publishes findings from the desk's 24 Nov 2026 holder and treasury
 ### Holder mix (top 100 holders)
 - Not reported. Nansen's LINK holder figures failed the on-chain check: it showed the Chainlink deployer with 75% (3.0B LINK), but on-chain it holds about 13 LINK, and the community staking pool showed 1.02% against 4.09% on-chain. Under process rule P12 the Nansen LINK figures, including the exchange share, are discarded.
 - Unscored: this line has no effect on the score, badge or ranking. Labels are Nansen's (a third-party labeler) and are leads, not confirmed ownership.
+
+## Treasury follow-up, 9 Dec 2026 (MST) — reported only, unscored
+
+This appendix does not change the v3 score, badge, gates, formula or `revenue_reaches_holders`. Nansen labels are leads from one third-party labeler. Every balance and transfer below was checked on-chain (Ethereum RPC `balanceOf` at block 26,592,504, transaction receipts, and full LINK transfer histories from the Blockscout public API). Hypotheses are labelled **Unverified**. Times are MST.
+
+### Treasury batches to Binance: still 58.85M LINK in 12 months, none on a pump day
+- From 9 Dec 2025 to 9 Dec 2026, the deposit address `0x9b1c1752…cde9` passed **58,850,000 LINK to Binance 14 in 18 transfers**, on 19 Dec 2025, 3 Apr, 19 Jun and 9 Oct 2026. There has been no batch since 9 Oct. Example: 9 Oct 2026, 2,725,000 LINK, [tx](https://etherscan.io/tx/0x3a38babee890d50904ad004c9b8dbe2002aa73b6bc791006f6358f276207a812).
+- The four batch days are the four largest net exchange-inflow days for LINK in the year (Nansen exchange flows). No other day is above 1.6M.
+- No batch fell on a pump day. The closest was 19 Dec 2025, when LINK closed +4.97% on the day and below the 10% five-day pump line.
+
+### Open item 2 closed: the full list of non-circulating Safes
+| Safe | LINK |
+|---|---:|
+| [`0x76287e0f…1a04`](https://etherscan.io/address/0x76287e0f7b107d1c9f8f01d5afac314ea8461a04) | 30,000,000 |
+| [`0x7594eb0c…43e4`](https://etherscan.io/address/0x7594eb0ca0a7f313befd59afe9e95c2201a443e4) | 30,000,000 |
+| [`0x5a8e77bc…bb4c`](https://etherscan.io/address/0x5a8e77bc30948cc9a51ae4e042d96e145648bb4c) | 30,000,000 |
+| [`0x8652fb67…e081`](https://etherscan.io/address/0x8652fb672253607c0061677bdcafb77a324de081) | 30,000,000 |
+| [`0x9bbb4663…8db8`](https://etherscan.io/address/0x9bbb46637a1df7cadec2afca19c2920cddcc8db8) | 30,000,000 |
+| [`0xe0b66bfc…ca80`](https://etherscan.io/address/0xe0b66bfc7344a80152bfec954942e2926a6fca80) | 29,400,000 |
+| [`0x0dffd343…4ce0`](https://etherscan.io/address/0x0dffd343c2d3460a7ead2797a687304beb394ce0) | 28,750,000 |
+| [`0x157235a3…bcca`](https://etherscan.io/address/0x157235a3cc6011d9c26a010875c2550246aabcca) | 22,000,000 |
+| [`0x5eab1966…181e`](https://etherscan.io/address/0x5eab1966d5f61e52c22d0279f06f175e36a7181e) | 3,000,000 |
+| **Total** | **233,150,000** |
+
+- The total matches CoinGecko's non-circulating figure (1B minus circulating) to within 30 LINK, so the list is complete. Three earlier Safes are now empty: `0xa42d0a18…`, `0xfb682b0d…` and `0x35a5dc3f…`.
+- At about 59M LINK a year, the remaining 233.15M would last about 4 years. **Hypothesis.**
+
+### Open item 4 closed: the Chainlink Reserve
+- The Reserve [`0x9a709b7b…9ec6`](https://etherscan.io/address/0x9a709b7b69ea42d5eeb1cebc48674c69e1569ec6) holds **7,061,892.92 LINK** and has never sent LINK out.
+- Its only funder is the Payment Layer [`0x5680681e…171d`](https://etherscan.io/address/0x5680681ed3767b96914ce741a308155c7fb9171d): 6,007,009 LINK in 52 deposits over 12 months. Latest: 3 Dec 2026, 9:35 AM MST, 134,682.47 LINK, [tx](https://etherscan.io/tx/0x8cf27472e855111deec4243d8d1f0edd78bce75ea7a220b4eb64ef5f554d7b48).
+
+### What feeds the Payment Layer
+- The Payment Layer received 10.89M LINK in 12 months. About **5.6–6.0M came from market buys**: the Uniswap V3 LINK-WETH pool (3.50M) and "Chainlink: Buybacks" [`0x8f3b89e0…bc70`](https://etherscan.io/address/0x8f3b89e0a78d16eab1493cc8bbc6f6f33339bc70) through CoW Protocol (2.12M; example [tx](https://etherscan.io/tx/0xece0a9fd7e36c73a851683d759ccaa33601d00717d4b43aed9e558b8fc05589f)).
+- About **4.8M came from the treasury**, along the path Safes → `0xd50f…` → `0x7a28…` → [`0x9d6a86fa…c157`](https://etherscan.io/address/0x9d6a86facdcf24859a38e6b9a2ef87610a4fc157) (Nansen-labeled "LinkPool") → Payment Layer. Examples: [`0xd50f…`→`0x7a28…`](https://etherscan.io/tx/0xbe587889da64da81dd0014d0199e8ce9d7ee1bd4487b437dc30defe385e20c3c) and [`0x7a28…`→`0x9d6a…`](https://etherscan.io/tx/0xc2ccc5ec7f21fe668b045eabbc6596ab0896296ec14af38e133395c93758c4d0), both 499,999 LINK on 19 Nov 2026.
+- Market buys (about 5.6–6.0M) are close to the Reserve deposits (6.0M). **Hypothesis (Unverified):** treasury LINK pays the Payment Layer's regular monthly payouts (likely node operators), and market-bought LINK funds the Reserve. The Payment Layer pools the coins, so the chain cannot show which LINK went where.
+
+### Open item 3 mostly closed: what `0xd50f…` → `0x7a28…` pays for
+- `0x7a28…` received about 6.82M LINK in 12 months. It paid 5.0M along the Payment Layer path above and **1.82M toward staking rewards**: `0x7a28…` → `0x1661f928…` → `0x7e10a625…` → the Staking v0.2 Reward Vault, 607,500 LINK each on 4 Feb, 24 Jun and 14 Oct 2026 (example [tx](https://etherscan.io/tx/0x09ee630a55cc1758d4315e83f90073b10d9f60d53452d96492fce765a4fb6fc8)).
+- The purpose of the Payment Layer's monthly payouts is still **Unverified**.
+
+### Holders and smart money
+- 199 of Nansen's top 200 LINK balances match on-chain. The deployer's 3.0B shown by Nansen is a phantom (about 13 LINK on-chain) and was discarded under P12.
+- From verified balances: the top 10 hold 29.8% of supply and the top 100 hold 59.9%. Nansen shows almost no smart-money holders (2 wallets, about $17K).
+
