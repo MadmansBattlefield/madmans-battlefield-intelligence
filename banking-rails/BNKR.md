@@ -307,3 +307,11 @@ This appendix publishes findings from the desk's 24 Nov 2026 holder and treasury
 - Issuer and other named holders: Two Nansen-labeled "BankrCoin (BNKR) Investment Recipient" wallets hold 3.78% and 3.68%. The largest holder (26.85%) is a contract with only a behavioral Nansen label (owner not identified). 3.46% sits in the burn address.
 - Checked on-chain: `balanceOf` / `totalSupply` read on each wallet named above (public Base RPC), 24 Nov 2026, about 4:35 AM MST; every figure matched. The exchange share itself is Nansen's top-100 sum and was checked on-chain only through its largest wallets.
 - Unscored: this line has no effect on the score, badge or ranking. Labels are Nansen's (a third-party labeler) and are leads, not confirmed ownership.
+
+## Nansen follow-up, 9 Dec 2026 (MST): the two "Investment Recipient" wallets are buyers — reported only, unscored
+
+This appendix does not change the v3 score, badge, gates, formula or `revenue_reaches_holders`. Balances were read with `balanceOf` on a public Base RPC and transfers checked with receipts (9 Dec 2026, about 6:10 AM MST).
+
+- Nansen labels [`0x2813…b0f4`](https://basescan.org/address/0x2813bbc5744faf12f2cc0bcd9a0376be41a5b0f4) (3,780,500,446 BNKR) and [`0x1ae8…dce4`](https://basescan.org/address/0x1ae824a5bf871d8ab4f1165fdce36978c085dce4) (3,685,315,478 BNKR) "BankrCoin (BNKR) Investment Recipient".
+- On-chain, both were filled only by withdrawals from a Coinbase main wallet [`0x40eb…50c6`](https://basescan.org/address/0x40ebc1ac8d4fedd2e144b75fe9c0420be82750c6), mostly on 31 Jul 2025 (33 and 28 transfers, roughly $2.6M each at the time; e.g. [tx `0xc148943e…`](https://basescan.org/tx/0xc148943ed5a1f18c5c1474dac2ecc1f7565123aab7f651a7da88d4de92ab9bc0) and [tx `0xf5159358…`](https://basescan.org/tx/0xf51593589ae27e1b4f09de4ef51f334fa2af7f8a4fee4b840c34c40e9a5d509f)). Neither has ever sent BNKR out.
+- **What it means:** these are large buyers who withdrew from Coinbase, not a team or investor allocation from the project. The owner is not identified. The report's fair-launch reading stands.

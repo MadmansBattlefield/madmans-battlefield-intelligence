@@ -66,9 +66,9 @@
   "layout_version": 3,
   "source_markdown": {
     "path": "banking-rails/ENA.md",
-    "sha256": "887bde0182d35a8ed2441307281f1830972975469572226e093dc948fa3eb988",
-    "bytes": 40017,
-    "extracted_at": "2026-11-24 17:30 MST",
+    "sha256": "bc42139aa66da100b9579f7ffe51ca16285202754d08802f6d339895e8e43f79",
+    "bytes": 42188,
+    "extracted_at": "2026-12-09 06:41 MST",
     "timezone_label": "MST"
   },
   "retrieval": {

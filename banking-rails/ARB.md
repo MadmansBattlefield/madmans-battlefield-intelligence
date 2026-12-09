@@ -256,3 +256,11 @@ layout_version: 3
 - **Pump day** = a daily close at least 10% above the close five days earlier. A team, foundation or treasury wallet selling (or funding a wallet that sells) on a pump day, without disclosure, fails Selling behavior.
 - Sources: [Tier A] = primary (chain reads, official docs, filings, the DEX's own API). A fact needs 1 Tier A or 2 Tier B, or it is marked [Unverified]. Unknowns say "Not found" and what would answer them.
 - Research only. Not investment advice.
+
+## Nansen follow-up, 9 Dec 2026 (MST): a label for Safe `0x140e…` — reported only, unscored
+
+This appendix does not change the v3 score, badge, gates, formula or `revenue_reaches_holders`.
+
+- Nansen labels Safe [`0x140e…9d98`](https://arbiscan.io/address/0x140e4d8d4229d5437efd6fc1beeb86cb2bcf9d98) "Arbitrum: ARB Treasury Management". That is one third-party label, a lead for open item 3: it fits the DAO's treasury-management programme, but no Tally or Snapshot proposal has been matched yet.
+- The 4 Sep 2026 pump-day transfer of 27,550,000 ARB from `0x140e…` to Coinbase Prime deposit address `0x905a…` was re-read on-chain (Arbitrum One receipt, 9 Dec 2026, about 6:30 AM MST; [tx `0xfbeb68ff…`](https://arbiscan.io/tx/0xfbeb68ff92371de55dee3e6ec95547b7f5ae344d07c392eb4d5ab61c4b7012bd)). It was sent at 7:03 AM MST and has the same amount as the 4 Sep sweep to Coinbase Prime 3 already listed in the evidence trail, so it is that sweep's inbound leg.
+- Nansen also labels [`0xef29…e1f4`](https://arbiscan.io/address/0xef297424bbc64b21fb405532b58fe77299f1e1f4) "ARB Multisig" (funded by the DAO Treasury); it used the same Coinbase Prime deposit address. The DAO Treasury [`0xf3fc…9b58`](https://arbiscan.io/address/0xf3fc178157fb3c87548baa86f9d24ba38e649b58) held 2.458B ARB on 9 Dec 2026 (`balanceOf`, Arbitrum One).

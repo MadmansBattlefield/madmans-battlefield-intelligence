@@ -63,9 +63,9 @@
   "layout_version": 3,
   "source_markdown": {
     "path": "banking-rails/ZBCN.md",
-    "sha256": "c7135e27f1b84113d71fa247f7efeafd58571dc4e56e7a1d1fb20d8cdb8d5d60",
-    "bytes": 84432,
-    "extracted_at": "2026-11-25 04:58 MST",
+    "sha256": "beb5094e950eee754930f9d0a06c6388629575267704d1b62662d09d4fb82eab",
+    "bytes": 90023,
+    "extracted_at": "2026-12-09 06:41 MST",
     "timezone_label": "MST"
   },
   "retrieval": {

@@ -64,9 +64,9 @@
   "layout_version": 3,
   "source_markdown": {
     "path": "banking-rails/CARDS.md",
-    "sha256": "34c336513c9f929682104771003447aeb9e07c121ea38eafea293dee57e57945",
-    "bytes": 36480,
-    "extracted_at": "2026-11-24 17:30 MST",
+    "sha256": "a3956c858f8a66fed333868647dc127028470e207257ad8d7cae70cb9acff826",
+    "bytes": 39032,
+    "extracted_at": "2026-12-09 06:41 MST",
     "timezone_label": "MST"
   },
   "retrieval": {

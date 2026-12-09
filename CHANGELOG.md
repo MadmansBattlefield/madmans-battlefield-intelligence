@@ -20,6 +20,18 @@ A project-growth narrative, with counts, is in [TIMELINE.md](TIMELINE.md).
 
 ---
 
+## 2026-12-09 — Nansen follow-ups: CARDS, ENA, BNKR, ARB; 9 Dec LINK, ZBCN and ONDO appendices logged (reported only)
+
+No v3 score, badge, formula, gate, or `revenue_reaches_holders` change. Nansen labels are leads; every transfer and balance cited was read on-chain.
+
+- **[CARDS](banking-rails/CARDS.md):** the issuer-labeled "Collector Crypt" wallet sent 55.3M CARDS (Apr–Nov 2026) to two trading wallets. On 27 Apr (+29% over 5 days), 10M went on to a MEXC deposit two minutes later. The send days cluster on strong up days (8 of 20 at the 20% threshold, p ≈ 0.02), but the first hop is a trading counterparty and market-making inventory is not ruled out, so no sale is proven.
+- **[ENA](banking-rails/ENA.md):** the "ENA Distributor" wallet moves ENA between Coinbase Prime custody wallets and sends 12.5M ENA a month to a Binance deposit address (none on pump days). "Ethena Labs" made a 170M ENA round trip with FalconX.
+- **[BNKR](banking-rails/BNKR.md):** the two Nansen "Investment Recipient" wallets (3.78B and 3.69B BNKR) were filled only by Coinbase withdrawals and never sent BNKR. They are buyers, not a project allocation.
+- **[ARB](banking-rails/ARB.md):** Nansen labels Safe `0x140e…` "Arbitrum: ARB Treasury Management" (a lead for open item 3). The 4 Sep 2026 27.55M ARB leg into Coinbase Prime was re-read on-chain.
+- **Logged here:** the 9 Dec 2026 appendices to [LINK](banking-rails/LINK.md), [ZBCN](banking-rails/ZBCN.md) and [ONDO](banking-rails/ONDO.md) published earlier today. Their `data/reports/*.json` source-markdown hash, byte count and extraction time were refreshed so `scripts/validate_reports.py` passes.
+
+---
+
 ## 2026-11-30 — VELO: open items 1 and 2, BSC supply, signer-weight corrections, DefiLlama identity, card-partner note (reported only; score stays 3.6 FAIL)
 
 Approved by Madman. No v3 score, badge, formula, gate, or `revenue_reaches_holders` change. VELO stays **3.6 / 10, ❌ FAIL**, and the front-matter `last_updated` date was left as it was (2026-11-16).
