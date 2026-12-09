@@ -64,9 +64,9 @@
   "layout_version": 3,
   "source_markdown": {
     "path": "banking-rails/ARB.md",
-    "sha256": "4941bb912f758c2aa86d35f89767803e571cacc90e54452b8f15c4a84eb87412",
-    "bytes": 32116,
-    "extracted_at": "2026-12-09 06:41 MST",
+    "sha256": "853d7f467d20f66a03d3942fd89676a4e42bdfca3eaa849748a1805889ffd7e1",
+    "bytes": 35150,
+    "extracted_at": "2026-12-09 15:05 MST",
     "timezone_label": "MST"
   },
   "retrieval": {

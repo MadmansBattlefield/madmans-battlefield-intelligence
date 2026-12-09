@@ -20,6 +20,12 @@ A project-growth narrative, with counts, is in [TIMELINE.md](TIMELINE.md).
 
 ---
 
+## 2026-12-09 — ARB: DAO programmes behind Safes `0x140e…` and `0xae8c…` identified (reported only; Madman approved 3:04 PM MST)
+
+- **[ARB](banking-rails/ARB.md):** Safe `0x140e…` (the source of the 27.55M ARB that went to Coinbase Prime on 4 Sep 2026) is the Arbitrum Foundation's Strategic Partnerships budget. The DAO approved it on Tally (proposal 786083…0465) and the Treasury Governor executed it on 20 Oct 2024. The Safe's 16 send days to Coinbase Prime show no pump-timing pattern (p = 0.70). Safe `0xae8c…` is the Gaming Catalyst Program (proposal 534724…2877, 10 Jun 2024). Open item 3 is closed. No score, badge or rank change.
+
+---
+
 ## 2026-12-09 — ONDO: `one_hop_sale_status` proven → not proven; Selling 3 → 4, overall 4.6 → 4.7 (Madman decisions 9:42 and 9:46 AM MST)
 
 Approved by Madman (9:42 AM MST): "Change ONDO to say a sale isn't proven, coins went to custody."
