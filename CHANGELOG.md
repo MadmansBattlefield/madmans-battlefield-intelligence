@@ -20,6 +20,10 @@ A project-growth narrative, with counts, is in [TIMELINE.md](TIMELINE.md).
 
 ---
 
+## 2026-12-11 — BLZ: Nansen-tagged company wallet → relay → Uniswap sells, concentrated on rally days (advisory only, reported, unscored; Madman approved 1:36 PM MST)
+
+- **[BLZ](banking-rails/BLZ.md):** new appendix "Nansen check, 9 Dec 2026 (MST)". Wallet `0xe9638c2d…` (tagged by Nansen as "Bluzelle: Company Wallet", a lead only, Unverified) sent 17,344,976 BLZ to relay `0x2abd3b47…`. The relay sold 20,214,382 BLZ into two Uniswap V2 pools on 57 UTC days, and about 38% of that (7,802,511 BLZ) went out on 4 rally days (10 May +30.8%, 1 Aug +27.8%, 23 Aug +45.3%, 24 Aug +46.1%). The day-count pump test is not significant (p = 0.14 / 0.09 / 0.10). Recorded as an advisory, not a FAIL: the origin has no free label and custody, OTC and market-maker routing are not ruled out. The treasury badge stays Unverified. No score, badge or rank change.
+
 ## 2026-12-09 — ARB: DAO programmes behind Safes `0x140e…` and `0xae8c…` identified (reported only; Madman approved 3:04 PM MST)
 
 - **[ARB](banking-rails/ARB.md):** Safe `0x140e…` (the source of the 27.55M ARB that went to Coinbase Prime on 4 Sep 2026) is the Arbitrum Foundation's Strategic Partnerships budget. The DAO approved it on Tally (proposal 786083…0465) and the Treasury Governor executed it on 20 Oct 2024. The Safe's 16 send days to Coinbase Prime show no pump-timing pattern (p = 0.70). Safe `0xae8c…` is the Gaming Catalyst Program (proposal 534724…2877, 10 Jun 2024). Open item 3 is closed. No score, badge or rank change.

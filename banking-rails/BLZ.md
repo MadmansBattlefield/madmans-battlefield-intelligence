@@ -205,3 +205,34 @@ layout_version: 3
 - Sources: [Tier A] = primary (chain reads, official docs, filings, the DEX's own API). A fact needs 1 Tier A or 2 Tier B, or it is marked [Unverified]. Unknowns say "Not found" and what would answer them.
 
 - Research only. Not investment advice.
+
+## Nansen check, 9 Dec 2026 (MST): BLZ sold on Uniswap through a relay from a Nansen-tagged company wallet — advisory only, reported, unscored
+
+This appendix does not change the v3 score, badge, gates, formula or `revenue_reaches_holders`. It records an **advisory**, not a FAIL.
+
+- **Evidence trail.** Wallet [`0xe9638c2d…`](https://etherscan.io/address/0xe9638c2d07eac8774d46b85e47cf53f52d60239f) is tagged by Nansen as "Bluzelle: Company Wallet". That tag is a lead only: Etherscan shows no name tag and there is no ENS reverse record, so the link to Bluzelle is **[Unverified]**. Between 25 May and 6 Dec 2026 this wallet sent 17,344,976 BLZ to relay [`0x2abd3b47…`](https://etherscan.io/address/0x2abd3b47cdeeddc833ea20c8202b773e2ede2c19), which has no label from any source. For example, it sent 1,000,000 BLZ on 29 Nov 2026 ([tx](https://etherscan.io/tx/0x29e47b84569916480d1e4fd51fbf6c42447e0a137e8d0c257a9adccfa740036e)) and 1,000,000 BLZ on 6 Dec 2026 ([tx](https://etherscan.io/tx/0xb16db31154ce2caf1477b29a3c25fd4aecfc4d9c717de239fa3a4070b4a6d973)).
+- **The relay's sells.** The relay sent **20,214,382 BLZ** into two Uniswap V2 pools (`0x5fa9569b…` BLZ-USDC, `0xcf4236db…` BLZ-WETH) on **57 UTC days**, 3 May – 9 Dec 2026. Every receipt checked is a Uniswap swap, and none is a liquidity add.
+- **Rally days.** About 38% of that BLZ (7,802,511) was sold on 4 rally days, measured as the Gate BLZ/USDT UTC daily close against the close 5 days earlier:
+
+| UTC day | 5-day move | BLZ sold |
+|---|---|---|
+| 10 May 2026 | +30.8% | 301,000 |
+| 1 Aug 2026 | +27.8% | 1,600,176 |
+| 23 Aug 2026 | +45.3% | 3,001,200 |
+| 24 Aug 2026 | +46.1% | 2,900,135 |
+
+- **Pump test (day count).** One-sided binomial test against BLZ's own base rate:
+  - 7 of 57 sell days at ≥10% (base 7.7%): p = 0.14
+  - 4 of 57 at ≥20% (base 3.0%): p = 0.09
+  - 3 of 57 at ≥30% (base 1.9%): p = 0.10
+
+  **The day count is not statistically significant at any threshold.** The concentration is in volume, not in the number of days.
+- **Labelled hypothesis [Unverified].** A Bluzelle company/treasury relay sold BLZ on the DEX, and its largest clips landed on rally days. Market-maker, liquidity-provider or OTC routing is not ruled out.
+- **Why this is not a FAIL.**
+  - The origin has no free label.
+  - Custody, OTC and market-maker routing are not ruled out.
+  - The day-count test is not significant.
+
+  The movement is recorded as an advisory with its evidence trail and a labelled hypothesis.
+
+**Effect:** none on scores, badge or rank. The treasury badge stays Unverified. Open question: a free label (Etherscan name tag or a Bluzelle disclosure) for `0xe9638c2d…` and for the relay `0x2abd3b47…`.
