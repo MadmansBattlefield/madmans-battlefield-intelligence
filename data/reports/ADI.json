@@ -63,9 +63,9 @@
   "layout_version": 3,
   "source_markdown": {
     "path": "banking-rails/ADI.md",
-    "sha256": "d434172186dc8b708e9c7bd04e77297e71ed64d9cf8a0179109e56d28669e8f7",
-    "bytes": 15601,
-    "extracted_at": "2026-12-13 07:16 MST",
+    "sha256": "5096a4ec46300d6726dbc0dfe8b3116fa195fad0f74e9484f97cc551f10623ff",
+    "bytes": 20216,
+    "extracted_at": "2026-12-13 08:22 MST",
     "timezone_label": "MST"
   },
   "retrieval": {
@@ -168,6 +168,12 @@
     },
     {
       "chain": "ethereum",
+      "address": "0x2e6bdb43d646524e81c3ce18ef600255a02ecbd0",
+      "url": "https://etherscan.io/address/0x2e6bdb43d646524e81c3ce18ef600255a02ecbd0",
+      "kind": "address"
+    },
+    {
+      "chain": "ethereum",
       "address": "0x41a561b972039a9ccb975a4c17b84c9f95099e15",
       "url": "https://etherscan.io/address/0x41a561b972039a9ccb975a4c17b84c9f95099e15",
       "kind": "address"
@@ -200,6 +206,12 @@
       "chain": "ethereum",
       "address": "0x92d705e8379d5782d6618eecb5644317e299f0f4",
       "url": "https://etherscan.io/address/0x92d705e8379d5782d6618eecb5644317e299f0f4",
+      "kind": "address"
+    },
+    {
+      "chain": "ethereum",
+      "address": "0x9cb8142aebbcdc60af7c97af897a67a8f3ca71c2",
+      "url": "https://etherscan.io/address/0x9cb8142aebbcdc60af7c97af897a67a8f3ca71c2",
       "kind": "address"
     },
     {

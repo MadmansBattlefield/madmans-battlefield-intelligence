@@ -120,7 +120,7 @@ Ops Multisig [`0x5ebd96…`](https://etherscan.io/address/0x5ebd96d8a9c77c524f5b
 - Uniswap V3 ADI-USDC 0.05% pool [`0x41a561…`](https://etherscan.io/address/0x41a561b972039a9ccb975a4c17b84c9f95099e15) — ~**1.70M ADI**
 - EOAs that forwarded to Etherscan-tagged **Crypto.com Deposit** and **KuCoin Deposit** addresses (e.g. `0xd1a8…`, `0x92d7…`, `0xe24d…`, `0xf2fe…`)
 
-**UTC pump-day test** (MEXC ADI/USDT daily closes; Multisig outs ≥50k ADI on days with a 5-day price history): base rates 9.5% / 2.0% / 0% at +10/20/30%. Hits 1 / 1 / 0 on 5 eligible days. One-sided binomial **p = 0.39 / 0.095 / 1.0** — **not significant**. The 29 Jun 2026 send (100k) landed on a +26.1% week; that single day does not meet the FAIL bar.
+**UTC pump-day test** (MEXC ADI/USDT daily closes; Multisig outs ≥50k ADI on days with a 5-day price history): base rates 9.5% / 2.0% / 0% at +10/20/30%. Hits 1 / 1 / 0 on 5 eligible days. One-sided binomial **p = 0.39 / 0.095 / 1.0** — **not significant**. Honesty note: with only **n = 5** eligible days this test has very low statistical power. "Not significant" here means *not proven*; it is **not** evidence of clean selling. The 29 Jun 2026 send (100k) landed on a +26.1% week; that single day does not meet the FAIL bar.
 
 **Disclosure:** no project report ties these Multisig→CEX hops to market-making vs discretionary sale at trade level.
 
@@ -128,7 +128,7 @@ Ops Multisig [`0x5ebd96…`](https://etherscan.io/address/0x5ebd96d8a9c77c524f5b
 
 ## 📊 Tokenomics & supply — How is it issued? · 4/10 · ❌ FAIL
 
-Docs ([tokenomics overview](https://docs.adi.foundation/adi-token/adi-tokenomics-overview)): genesis **999,999,999**; Team 10%, Private 12%, Treasury 25%, Community 35%, Partnerships 10%, Liquidity 4%, Incentives 4%. Team/Private/Partnerships: 12-month cliff, 72-month vest. Monthly unlocks on the 9th. On-chain `totalSupply` matches. CoinGecko circulating (~8.65M) is far below the docs' TGE circulating table (~58.6M) — that gap is **Unverified**. FDV ~$7B on a sub-$2k monthly fee base is the main supply risk. **4**.
+Docs ([tokenomics overview](https://docs.adi.foundation/adi-token/adi-tokenomics-overview)): genesis **999,999,999**; Team 10%, Private 12%, Treasury 25%, Community 35%, Partnerships 10%, Liquidity 4%, Incentives 4%. Team/Private/Partnerships: 12-month cliff, 72-month vest. Monthly unlocks on the 9th. On-chain `totalSupply` matches. CoinGecko circulating (~8.65M) is far below the docs' TGE circulating table (~58.6M). The gap is a counting difference: the docs counted Liquidity/Incentives (and small Treasury/Community slices) as circulating on paper, but most of those tokens still sit in the tagged allocation Safes. It is **not** a hidden 50M dump (see addendum). FDV ~$7B on a sub-$2k monthly fee base is the main supply risk. **4**.
 
 ## 💧 Liquidity & market — Can you trade it? · 5/10 · ❌ FAIL
 
@@ -144,7 +144,7 @@ FIFA partnership is **Confirmed** on FIFA's site. DefiLlama shows PredictStreet 
 
 ## 🛡️ Security & audits — Has it been checked? · 5/10 · ❌ FAIL
 
-Security model inherits zkSync / zkStack. L2BEAT Stage 0. The docs "Audits" page did not return a usable audit list in this pass (404). No ADI-token exploit found. Without primary audit PDFs scored here, this stays **5**.
+Security model inherits zkSync / zkStack. L2BEAT Stage 0. The docs Audits page is live at [docs.adi.foundation/audits](https://docs.adi.foundation/audits) (our first pass hit a wrong URL and got a 404). It lists OpenZeppelin's [ADI Token Audit](https://www.openzeppelin.com/news/adi-token-audit) (published 9 Oct 2025; review window 16–23 May 2025; 5 issues, 0 critical/high/medium, all resolved) and a [Hacken ADI Chain page](https://hacken.io/audits/adi-chain/) ("3 audits"; individual report scopes were not checked line by line). The token is an upgradeable **UUPS proxy** whose upgrades are gated by `UPGRADER_ROLE`, with no timelock in the token code (see addendum). No ADI-token exploit found. Score unchanged at **5** pending Madman review.
 
 ## ⚖️ Regulatory — Any licences or cases? · 7/10 · ✅ PASS
 
@@ -152,7 +152,7 @@ Gibraltar prediction-market licence for ADI Predictstreet was previously **Confi
 
 ## 📅 Catalysts & calendar — What could move it? · 5/10 · ❌ FAIL
 
-Near-term: FIFA World Cup 2026 Predictstreet rollout; any real DDSC / Palm USD settlement volume; possible vesting distributions after the Dec 2026 cliff. The same cliff and the tiny float cut both ways — unlock headlines can pressure price. No automatic buyback catalyst. **5**.
+The FIFA World Cup 2026 **ended in July 2026**, so it is no longer a near-term catalyst. PredictStreet TVL is about **$640k** (DefiLlama, 13 Dec 2026). Remaining catalysts: BUIDL on ADI (announced Dec 2026, on-chain AUM Unverified), Anchorage adiUSD (targeted early 2027), any real DDSC / Palm USD settlement volume; possible vesting distributions after the Dec 2026 cliff. The same cliff and the tiny float cut both ways — unlock headlines can pressure price. No automatic buyback catalyst. **5**.
 
 ---
 
@@ -203,9 +203,43 @@ This is a **methodology difference**, not a missing 50M dump on the open market.
 | **Confirmed live** | ADI Chain mainnet (L2BEAT Stage 0); ADI as gas; FIFA × ADI Predictstreet; DDSC on ADI (CBUAE-licensed; IHC-disclosed AED 110M / ~$30M transfer; ~$11M AED-peg supply on DefiLlama); Sirius founding of ADI Foundation; Gibraltar Predictstreet licence (prior Confirmed). |
 | **Signed / early** | IHC + FAB + Sirius DDSC consortium (live but thin scale); $50M strategic raise (amount Confirmed in foundation release; **investor identity Unverified**); Chainlink reserve-feed work for DDSC (announced). |
 | **Dec 2025 MoUs only** | BlackRock, Mastercard, Franklin Templeton — explore tokenization / payments / ADGM rails. **Not** live BlackRock/Mastercard/Franklin products on ADI. |
-| **Unverified / weak** | Palm USD scale on ADI; "governments in 20+ countries"; M-Pesa named only in about-boilerplate; fee revenue from DDSC/FIFA flowing to ADI holders (**none** automatic). |
+| **Unverified / weak** | Palm USD scale on ADI; "governments in 20+ countries"; M-Pesa (MoU only, not live production); fee revenue from DDSC/FIFA flowing to ADI holders (**none** automatic). |
 
 **Bottom line unchanged:** the institutional names are real; on-chain fees are still tiny; holders still have **no** automatic claim on that revenue. Overall **5.1 · FAIL** (Revenue gate) stands.
+
+
+## Verified Update, 13 Dec 2026 (MST) — advisory / factual addendum, unscored
+
+**No scores, badges or rank changed.** Everything below was checked against on-chain state or primary sources on 13 Dec 2026 (MST).
+
+### Token admin and upgrade risk (Ethereum RPC + verified source)
+
+- ERC1967 implementation slot on [`0x8b1484…caea`](https://etherscan.io/token/0x8b1484d57abbe239bb280661377363b03c89caea) = [`0x9cb8142a…71C2`](https://etherscan.io/address/0x9cb8142aebbcdc60af7c97af897a67a8f3ca71c2) (verified source name `ADI`). The ERC1967 admin slot is empty, so this is a **UUPS** proxy: the upgrade check lives in the implementation.
+- Verified source: `_authorizeUpgrade(...) onlyRole(UPGRADER_ROLE)`; `BURNER_ROLE` exists; there is no separate MINTER role. `DEFAULT_ADMIN_ROLE` controls the rescue functions and grants all roles. **There is no timelock in the token code.**
+- `initialize()` granted `DEFAULT_ADMIN_ROLE` to the deployer EOA [`0x2e6BdB…cbD0`](https://etherscan.io/address/0x2e6bdb43d646524e81c3ce18ef600255a02ecbd0) (creation tx [`0x9b1255…c83f`](https://etherscan.io/tx/0x9b1255564f150a395152885467370c3bf205c78f232e45aae5ddebb8a244c83f), block 23,841,449).
+- Today `hasRole` returns **false** for the deployer on DEFAULT_ADMIN, UPGRADER and BURNER. Admin was handed off. The ops Multisig `0x5ebd96…` also holds **none** of these roles.
+- **Not independently verified:** the outside claim that a 2-of-3 Safe `0x21fC…1af6` now holds admin/upgrader. We did not complete the role-event scan or Safe owner/threshold read in this pass. Treat the current holder and threshold as **Unverified** until someone reads them on-chain.
+
+### Audits
+
+Docs Audits page is live and lists OpenZeppelin (token, 9 Oct 2025) and Hacken (chain). The OpenZeppelin scope was the `adi-token-smart-contract` repo at commit `520521db`. Whether that commit matches the deployed implementation was **not** byte-compared. We found no separately labelled "V2" audit.
+
+### Kalshi
+
+Kalshi denied the stronger readings of the World Cup deal. Its spokesperson told [Gambling Insider (7 Jul 2026)](https://www.gamblinginsider.com/news/170192/kalshi-and-adi-predictstreet-who-are-the-real-world-cup-winners): "Kalshi is not providing market-making services to ADI Predictstreet, nor is it investing in ADI Chain." Order-flow routing is only a possible **future** step. Treat any ADI material implying Kalshi liquidity or investment as **Contradicted** by Kalshi on the record. The co-branding / marketing partnership itself is Confirmed.
+
+### New partnerships (classification)
+
+| Item | Status | Source |
+|---|---|---|
+| BlackRock **BUIDL** launch on ADI via Securitize | **Announced** (10 Dec 2026). On-chain AUM on ADI: **Unverified**. DefiLlama's BUIDL page lists 8 chains, and ADI is not one of them. | ZAWYA, 10 Dec 2026 |
+| Anchorage Digital **adiUSD** | **Signed / planned** for early 2027, not live | Anchorage press room, 9 Dec 2026 |
+| KAIO institutional RWA | **Announced** | ZAWYA, 8 Dec 2026 |
+| Fasset (UAE KYC / on-off ramp) | **Signed / early** | ZAWYA |
+| H2O Hospitality (UAE travel / consumer payments) | **Signed / early** | PR Newswire |
+| M-Pesa Africa | **MoU only**, not live production | Confirmed MoU |
+
+**Bottom line unchanged:** headline names keep stacking up, but the one with real money attached (BUIDL) has no verifiable AUM on ADI yet. Fees are still tiny, and holders still have no automatic claim on revenue. Overall **5.1 · FAIL** stands.
 
 ---
 

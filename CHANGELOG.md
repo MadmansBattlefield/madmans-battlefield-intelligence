@@ -20,6 +20,11 @@ A project-growth narrative, with counts, is in [TIMELINE.md](TIMELINE.md).
 
 ---
 
+## 2026-12-13 — ADI: verified update — UUPS/admin roles, live Audits page, Kalshi denial, BUIDL/Anchorage/KAIO/Fasset/H2O/M-Pesa classification, stale-catalyst fixes (advisory / factual, unscored; staged locally, NOT yet approved for push)
+
+- **[ADI](banking-rails/ADI.md):** new addendum "Verified Update, 13 Dec 2026 (MST)". Token is a UUPS proxy (impl `0x9cb8…71C2`); upgrades gated by `UPGRADER_ROLE`; no timelock in token code; the deployer EOA no longer holds admin/upgrader/burner. The current holder (claimed 2-of-3 Safe) is **Unverified**. Audits page is live (OpenZeppelin token 9 Oct 2025 + Hacken). Kalshi on-record denial of market-making or investing (Gambling Insider, 7 Jul 2026). BUIDL on ADI is announced, but ADI AUM is **Unverified**.
+- Fixes: FIFA World Cup 2026 ended in Jul 2026 (no longer near-term); PredictStreet TVL ~$640k; circulating-gap wording in Tokenomics now matches the addendum; pump-day test notes n = 5 has low power. **No score, badge or rank change** (stays 5.1 FAIL; CAUTION).
+
 ## 2026-12-13 — ADI: deeper Multisig→CEX/Kraken relay graph + circulating-supply gap note (advisory / factual addendum, unscored; Madman approved 7:15 AM MST)
 
 - **[ADI](banking-rails/ADI.md):** new appendix "Deeper Nansen & On-Chain Check, 13 Dec 2026 (MST)". Unlabeled EOAs `0x7865…` / `0xe8e5…` are Multisig→KuCoin/Crypto.com/**Kraken** relays; trading-bot path `0x1afc…` → `0x7947…` → Kraken. Circ gap (docs ~58.6M vs CoinGecko ~8.65M) explained as docs-vs-float methodology. Backers table: Confirmed live vs Signed/early vs Dec 2025 MoUs (BlackRock/Mastercard/Franklin) vs Unverified. **No score, badge or rank change** (stays 5.1 FAIL; Selling 4; CAUTION).
