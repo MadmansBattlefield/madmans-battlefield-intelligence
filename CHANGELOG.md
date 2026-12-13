@@ -20,6 +20,10 @@ A project-growth narrative, with counts, is in [TIMELINE.md](TIMELINE.md).
 
 ---
 
+## 2026-12-13 — ADI: deeper Multisig→CEX/Kraken relay graph + circulating-supply gap note (advisory / factual addendum, unscored; Madman approved 7:15 AM MST)
+
+- **[ADI](banking-rails/ADI.md):** new appendix "Deeper Nansen & On-Chain Check, 13 Dec 2026 (MST)". Unlabeled EOAs `0x7865…` / `0xe8e5…` are Multisig→KuCoin/Crypto.com/**Kraken** relays; trading-bot path `0x1afc…` → `0x7947…` → Kraken. Circ gap (docs ~58.6M vs CoinGecko ~8.65M) explained as docs-vs-float methodology. Backers table: Confirmed live vs Signed/early vs Dec 2025 MoUs (BlackRock/Mastercard/Franklin) vs Unverified. **No score, badge or rank change** (stays 5.1 FAIL; Selling 4; CAUTION).
+
 ## 2026-12-13 — ADI: first v3 report (Madman approved 7:09 AM MST)
 
 - **[ADI](banking-rails/ADI.md):** new report. Overall **5.1 / 10 · FAIL**. Revenue **2** (hard gate). Selling **4** (not proven; Multisig→KuCoin/Crypto.com deposits verified on-chain; UTC pump-day test on MEXC closes not significant). Holdings concentrated (~98% top 10; circ ~0.87%). FIFA Predictstreet Confirmed; L2BEAT Stage 0; DefiLlama fees ~$1.6k/30d; no automatic holder accrual.

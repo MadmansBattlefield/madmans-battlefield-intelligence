@@ -174,4 +174,39 @@ Near-term: FIFA World Cup 2026 Predictstreet rollout; any real DDSC / Palm USD s
 
 ---
 
+
+## Deeper Nansen & On-Chain Check, 13 Dec 2026 (MST) — advisory / factual addendum, unscored
+
+A second pass after the first report mapped the unlabeled hops out of ops Multisig [`0x5ebd96…`](https://etherscan.io/address/0x5ebd96d8a9c77c524f5bbd560ed5e0b538fc0679) (Nansen "ADI Multisig" — lead only). **No scores changed.** Selling stays **4 (not proven)**. Nansen labels are leads; every wallet below was checked on-chain and/or against Etherscan name tags (P12).
+
+### Ops Multisig → CEX relays
+
+| Hop | What it does |
+|---|---|
+| [`0x7865417a…`](https://etherscan.io/address/0x7865417a4959627eb1f64c2e0cb60fa9bc244649) | Unlabeled EOA funded **only** by the Multisig. Forwards ADI to **Crypto.com Deposit** [`0xd1a8…`](https://etherscan.io/address/0xd1a8eb499abd9d953f3ae77ece4dd7b07bf3e083), **KuCoin Deposit** [`0x92d7…`](https://etherscan.io/address/0x92d705e8379d5782d6618eecb5644317e299f0f4), and **Kraken Deposit** [`0xda21…`](https://etherscan.io/address/0xda210e140405b9f94a5348167c803cda05f325d4) (~5.15M ADI total). |
+| [`0xe8e55287…`](https://etherscan.io/address/0xe8e552871cdc9d7a6af10b809674489593ce85a8) | Same pattern (~1.50M ADI): Multisig → this EOA → Kraken / KuCoin / Crypto.com deposits. |
+| [`0x1afc806d…`](https://etherscan.io/address/0x1afc806d8fda09ce9b9331ef9cc3c4239b9e8e55) → [`0x7947f77a…`](https://etherscan.io/address/0x7947f77a0f7d6ae0e2043491cd6e91b0d6afe9d8) | Multisig → unlabeled hop → Nansen "Trading Bot" lead → **Kraken** cluster. |
+
+**Read:** these look like ops / market-maker **inventory relays**, not independent whales. Premium labels on the EOAs were empty — no named MM firm. Direct Multisig sends to KuCoin and Crypto.com (already in the main report) still stand; **Kraken** is the new third CEX. The UTC pump-day test is still not significant. Sale vs MM inventory is still **not proven** at trade level.
+
+### Circulating supply gap (docs ~58.6M vs CoinGecko ~8.65M)
+
+This is a **methodology difference**, not a missing 50M dump on the open market.
+
+- CoinGecko circulating (~**8.65M**) lines up with the sum of **non-allocation** top holders (~**8.60M**): mostly CEX hot/deposit wallets, the Uni V3 pool, and a few smaller Safes/EOAs.
+- The docs' TGE "circulating" table (~**58.6M**) counted Liquidity, Incentives, and small Treasury/Community bullets as circulating **on paper**. Most of those tokens still sit in the Etherscan-tagged **allocation Safes** (Community, Treasury, Team, Private, Partnerships), so exchanges correctly leave them out of float.
+
+### Backers & partnerships (classification only)
+
+| Bucket | What |
+|---|---|
+| **Confirmed live** | ADI Chain mainnet (L2BEAT Stage 0); ADI as gas; FIFA × ADI Predictstreet; DDSC on ADI (CBUAE-licensed; IHC-disclosed AED 110M / ~$30M transfer; ~$11M AED-peg supply on DefiLlama); Sirius founding of ADI Foundation; Gibraltar Predictstreet licence (prior Confirmed). |
+| **Signed / early** | IHC + FAB + Sirius DDSC consortium (live but thin scale); $50M strategic raise (amount Confirmed in foundation release; **investor identity Unverified**); Chainlink reserve-feed work for DDSC (announced). |
+| **Dec 2025 MoUs only** | BlackRock, Mastercard, Franklin Templeton — explore tokenization / payments / ADGM rails. **Not** live BlackRock/Mastercard/Franklin products on ADI. |
+| **Unverified / weak** | Palm USD scale on ADI; "governments in 20+ countries"; M-Pesa named only in about-boilerplate; fee revenue from DDSC/FIFA flowing to ADI holders (**none** automatic). |
+
+**Bottom line unchanged:** the institutional names are real; on-chain fees are still tiny; holders still have **no** automatic claim on that revenue. Overall **5.1 · FAIL** (Revenue gate) stands.
+
+---
+
 **Research only. Not financial advice. Not a recommendation to buy or sell.**

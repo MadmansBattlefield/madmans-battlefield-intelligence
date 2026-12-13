@@ -63,9 +63,9 @@
   "layout_version": 3,
   "source_markdown": {
     "path": "banking-rails/ADI.md",
-    "sha256": "57d8abac68a421f513496376194edde0ba55ee88073bd5b4c05fdd5bf2ec135a",
-    "bytes": 11875,
-    "extracted_at": "2026-12-13 07:10 MST",
+    "sha256": "d434172186dc8b708e9c7bd04e77297e71ed64d9cf8a0179109e56d28669e8f7",
+    "bytes": 15601,
+    "extracted_at": "2026-12-13 07:16 MST",
     "timezone_label": "MST"
   },
   "retrieval": {
@@ -150,6 +150,12 @@
     },
     {
       "chain": "ethereum",
+      "address": "0x1afc806d8fda09ce9b9331ef9cc3c4239b9e8e55",
+      "url": "https://etherscan.io/address/0x1afc806d8fda09ce9b9331ef9cc3c4239b9e8e55",
+      "kind": "address"
+    },
+    {
+      "chain": "ethereum",
       "address": "0x251593a48cda579bc504030780a1d704ef2751b4",
       "url": "https://etherscan.io/address/0x251593a48cda579bc504030780a1d704ef2751b4",
       "kind": "address"
@@ -174,9 +180,45 @@
     },
     {
       "chain": "ethereum",
+      "address": "0x7865417a4959627eb1f64c2e0cb60fa9bc244649",
+      "url": "https://etherscan.io/address/0x7865417a4959627eb1f64c2e0cb60fa9bc244649",
+      "kind": "address"
+    },
+    {
+      "chain": "ethereum",
+      "address": "0x7947f77a0f7d6ae0e2043491cd6e91b0d6afe9d8",
+      "url": "https://etherscan.io/address/0x7947f77a0f7d6ae0e2043491cd6e91b0d6afe9d8",
+      "kind": "address"
+    },
+    {
+      "chain": "ethereum",
       "address": "0x8b1484d57abbe239bb280661377363b03c89caea",
       "url": "https://etherscan.io/token/0x8b1484d57abbe239bb280661377363b03c89caea",
       "kind": "token"
+    },
+    {
+      "chain": "ethereum",
+      "address": "0x92d705e8379d5782d6618eecb5644317e299f0f4",
+      "url": "https://etherscan.io/address/0x92d705e8379d5782d6618eecb5644317e299f0f4",
+      "kind": "address"
+    },
+    {
+      "chain": "ethereum",
+      "address": "0xd1a8eb499abd9d953f3ae77ece4dd7b07bf3e083",
+      "url": "https://etherscan.io/address/0xd1a8eb499abd9d953f3ae77ece4dd7b07bf3e083",
+      "kind": "address"
+    },
+    {
+      "chain": "ethereum",
+      "address": "0xda210e140405b9f94a5348167c803cda05f325d4",
+      "url": "https://etherscan.io/address/0xda210e140405b9f94a5348167c803cda05f325d4",
+      "kind": "address"
+    },
+    {
+      "chain": "ethereum",
+      "address": "0xe8e552871cdc9d7a6af10b809674489593ce85a8",
+      "url": "https://etherscan.io/address/0xe8e552871cdc9d7a6af10b809674489593ce85a8",
+      "kind": "address"
     }
   ],
   "pump_day_test": {
