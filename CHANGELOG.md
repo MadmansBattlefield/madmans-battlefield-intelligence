@@ -20,6 +20,10 @@ A project-growth narrative, with counts, is in [TIMELINE.md](TIMELINE.md).
 
 ---
 
+## 2026-12-13 — ADI: first v3 report (Madman approved 7:09 AM MST)
+
+- **[ADI](banking-rails/ADI.md):** new report. Overall **5.1 / 10 · FAIL**. Revenue **2** (hard gate). Selling **4** (not proven; Multisig→KuCoin/Crypto.com deposits verified on-chain; UTC pump-day test on MEXC closes not significant). Holdings concentrated (~98% top 10; circ ~0.87%). FIFA Predictstreet Confirmed; L2BEAT Stage 0; DefiLlama fees ~$1.6k/30d; no automatic holder accrual.
+
 ## 2026-12-11 — BLZ: Nansen-tagged company wallet → relay → Uniswap sells, concentrated on rally days (advisory only, reported, unscored; Madman approved 1:36 PM MST)
 
 - **[BLZ](banking-rails/BLZ.md):** new appendix "Nansen check, 9 Dec 2026 (MST)". Wallet `0xe9638c2d…` (tagged by Nansen as "Bluzelle: Company Wallet", a lead only, Unverified) sent 17,344,976 BLZ to relay `0x2abd3b47…`. The relay sold 20,214,382 BLZ into two Uniswap V2 pools on 57 UTC days, and about 38% of that (7,802,511 BLZ) went out on 4 rally days (10 May +30.8%, 1 Aug +27.8%, 23 Aug +45.3%, 24 Aug +46.1%). The day-count pump test is not significant (p = 0.14 / 0.09 / 0.10). Recorded as an advisory, not a FAIL: the origin has no free label and custody, OTC and market-maker routing are not ruled out. The treasury badge stays Unverified. No score, badge or rank change.

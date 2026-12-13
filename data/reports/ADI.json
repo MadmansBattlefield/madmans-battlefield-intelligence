@@ -1,0 +1,236 @@
+{
+  "schema_version": "report.v1",
+  "ticker": "ADI",
+  "name": "ADI",
+  "chain": "ethereum",
+  "contract": "0x8b1484d57abbe239bb280661377363b03c89caea",
+  "overall_score": 5.1,
+  "overall_verdict": "FAIL",
+  "section_scores": {
+    "revenue": 2,
+    "foundation_team": 7,
+    "insider_holdings": 4,
+    "selling_behavior": 4,
+    "tokenomics_supply": 4,
+    "liquidity_market": 5,
+    "product_development": 7,
+    "adoption_customers": 6,
+    "security_audits": 5,
+    "regulatory": 7,
+    "catalysts": 5
+  },
+  "sections_passed": 4,
+  "gates_failed": [
+    "revenue"
+  ],
+  "hard_gates": {
+    "revenue": {
+      "score": 2,
+      "threshold": 3,
+      "tripped": true
+    },
+    "selling_behavior": {
+      "score": 4,
+      "threshold": 3,
+      "tripped": false
+    }
+  },
+  "red_lines": {
+    "hack_exploit": "none found on the ADI token contract in this pass",
+    "mint_path_live": "no owner() on the L1 ERC-20; totalSupply fixed at 999,999,999",
+    "team_wallet_to_exchange_during_pump": "ops Multisig routed to KuCoin and Crypto.com deposits; one Multisig send day in the MEXC window coincided with a +26% week (29 Jun 2026), but the day-count pump test is not significant",
+    "one_hop_sale_status": "not_proven",
+    "treasury_in_single_key_wallets": "no for tagged allocation Safes (8-of-10) and ops Multisig (2-of-3); some EOA hops between Multisig and CEX deposits are unlabeled",
+    "revenue_to_holders": "none automatic; gas fees are tiny and staking is described as a treasury-backed pool that avoids minting, not a fee share"
+  },
+  "price_usd": 6.96,
+  "price_source": "CoinGecko, 13 Dec 2026 ~6:40 AM MST",
+  "front_matter_extras": {
+    "methodology_effective": "2026-11-16",
+    "revenue_reaches_holders": "no",
+    "revenue_mechanism": "ADI is required gas on ADI Chain. DefiLlama shows ~$1.6k fees/revenue in 30 days. Docs describe staking into a treasury-backed pool that avoids minting. There is no burn, buyback, or fee share to holders.",
+    "pump_day_price_source": "MEXC ADI/USDT daily UTC closes",
+    "pump_day_disclosure_quality": "not_applicable",
+    "pump_day_undisclosed_penalty_applied": false,
+    "dual_review": "not_run",
+    "attributions": []
+  },
+  "key_numbers": {
+    "price_usd": 6.96,
+    "total_supply_text": "999,999,999"
+  },
+  "last_updated": "2026-12-13",
+  "layout_version": 3,
+  "source_markdown": {
+    "path": "banking-rails/ADI.md",
+    "sha256": "57d8abac68a421f513496376194edde0ba55ee88073bd5b4c05fdd5bf2ec135a",
+    "bytes": 11875,
+    "extracted_at": "2026-12-13 07:10 MST",
+    "timezone_label": "MST"
+  },
+  "retrieval": {
+    "price_source_read": "CoinGecko, 13 Dec 2026 ~6:40 AM MST",
+    "source_read_dates": [
+      "13 Dec 2026",
+      "2026-12-13"
+    ],
+    "arkham_read": null
+  },
+  "evidence_links": [
+    {
+      "claim": "Token",
+      "url": "https://etherscan.io/token/0x8b1484d57abbe239bb280661377363b03c89caea",
+      "kind": "token",
+      "tier": null,
+      "date_read": null
+    },
+    {
+      "claim": "Tokenomics docs",
+      "url": "https://docs.adi.foundation/adi-token/adi-tokenomics-overview",
+      "kind": "doc",
+      "tier": null,
+      "date_read": null
+    },
+    {
+      "claim": "Utility docs",
+      "url": "https://docs.adi.foundation/adi-token/adi-token-utility",
+      "kind": "doc",
+      "tier": null,
+      "date_read": null
+    },
+    {
+      "claim": "FIFA partnership",
+      "url": "https://inside.fifa.com/tournament-organisation/commercial/news/adi-predictstreet-official-prediction-market-partner-fifa-world-cup-2026",
+      "kind": "other",
+      "tier": null,
+      "date_read": null
+    },
+    {
+      "claim": "L2BEAT ADI",
+      "url": "https://l2beat.com/scaling/projects/adi",
+      "kind": "other",
+      "tier": null,
+      "date_read": null
+    },
+    {
+      "claim": "DefiLlama ADI",
+      "url": "https://defillama.com/chain/ADI",
+      "kind": "doc",
+      "tier": null,
+      "date_read": null
+    },
+    {
+      "claim": "Ops Multisig",
+      "url": "https://etherscan.io/address/0x5ebd96d8a9c77c524f5bbd560ed5e0b538fc0679",
+      "kind": "address",
+      "tier": null,
+      "date_read": null
+    },
+    {
+      "claim": "Community Fund Safe",
+      "url": "https://etherscan.io/address/0x251593a48cda579bc504030780a1d704ef2751b4",
+      "kind": "address",
+      "tier": null,
+      "date_read": null
+    },
+    {
+      "claim": "Treasury Reserves Safe",
+      "url": "https://etherscan.io/address/0x13d9b528d8dd6a77451e9e97c93838dac6bd5165",
+      "kind": "address",
+      "tier": null,
+      "date_read": null
+    }
+  ],
+  "addresses_examined": [
+    {
+      "chain": "ethereum",
+      "address": "0x13d9b528d8dd6a77451e9e97c93838dac6bd5165",
+      "url": "https://etherscan.io/address/0x13d9b528d8dd6a77451e9e97c93838dac6bd5165",
+      "kind": "address"
+    },
+    {
+      "chain": "ethereum",
+      "address": "0x251593a48cda579bc504030780a1d704ef2751b4",
+      "url": "https://etherscan.io/address/0x251593a48cda579bc504030780a1d704ef2751b4",
+      "kind": "address"
+    },
+    {
+      "chain": "ethereum",
+      "address": "0x2ac6c14a34a2a79d1a97f61cbcb40e24e71c692b",
+      "url": "https://etherscan.io/address/0x2ac6c14a34a2a79d1a97f61cbcb40e24e71c692b",
+      "kind": "address"
+    },
+    {
+      "chain": "ethereum",
+      "address": "0x41a561b972039a9ccb975a4c17b84c9f95099e15",
+      "url": "https://etherscan.io/address/0x41a561b972039a9ccb975a4c17b84c9f95099e15",
+      "kind": "address"
+    },
+    {
+      "chain": "ethereum",
+      "address": "0x5ebd96d8a9c77c524f5bbd560ed5e0b538fc0679",
+      "url": "https://etherscan.io/address/0x5ebd96d8a9c77c524f5bbd560ed5e0b538fc0679",
+      "kind": "address"
+    },
+    {
+      "chain": "ethereum",
+      "address": "0x8b1484d57abbe239bb280661377363b03c89caea",
+      "url": "https://etherscan.io/token/0x8b1484d57abbe239bb280661377363b03c89caea",
+      "kind": "token"
+    }
+  ],
+  "pump_day_test": {
+    "definition": "utc_daily_close_at_least_10pct_above_close_5_days_earlier",
+    "price_source": "MEXC ADI/USDT daily UTC closes",
+    "timezone": "UTC",
+    "lookback_days": 5,
+    "threshold_pct": 10,
+    "methodology_effective_from": "2026-11-16",
+    "rescored_under_effective_rules": true,
+    "proven_pump_day_sale": "no",
+    "selling_not_proven": true,
+    "disclosure_quality": "not_applicable",
+    "pump_day_undisclosed_penalty_applied": false,
+    "one_hop_sale_status": "not_proven",
+    "flags_noted_in_report": [
+      "team_wallet_to_exchange_during_pump: ops Multisig routed to KuCoin and Crypto.com deposits; one Multisig send day in the MEXC window coincided with a +26% week (29 Jun 2026), but the day-count pump test is not significant"
+    ]
+  },
+  "revenue_accrual": {
+    "reaches_holders": "no",
+    "mechanisms": [
+      "burn",
+      "buyback",
+      "staking_yield_from_fees",
+      "fee_share"
+    ],
+    "automatic_onchain": false,
+    "executed": false,
+    "inconsistent_with_score": false,
+    "notes": "The business on-chain is tiny. A few thousand dollars a month of fees against a ~$60M market cap and a ~$7B FDV is not a revenue story. **2**, so the Revenue hard gate fails."
+  },
+  "attributions": [],
+  "review": {
+    "selling_holdings_low_confidence_flag": false,
+    "selling_holdings_single_source_arkham_flag": false,
+    "revenue_accrual_inconsistent": false,
+    "flag_notes": [],
+    "dual_review": {
+      "status": "not_run",
+      "threshold_points": 2,
+      "selling_behavior": {
+        "scorer_a": null,
+        "scorer_b": null,
+        "delta": null,
+        "reconciliation_note": null
+      },
+      "insider_holdings": {
+        "scorer_a": null,
+        "scorer_b": null,
+        "delta": null,
+        "reconciliation_note": null
+      }
+    }
+  },
+  "sources": []
+}
